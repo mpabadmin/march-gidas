@@ -1149,7 +1149,7 @@ const MC = (() => {
   const RTM = RT.concat(['SC', 'kita']), UNM = UN.concat(['VV']);
   const MGRP = [['an', 'Analgetikai'], ['ab', 'Antibiotikai'], ['ot', 'Kita'], ['fl', 'Skysčiai'], ['bl', 'Kraujo produktai']];
   const known = nm => { nm = String(nm || '').trim().toLowerCase(); return nm ? (E.vaistai || []).find(v => [v.id, v.name, dn(v)].some(x => String(x || '').toLowerCase() === nm)) : null; };
-  const BLP = ['Šviežias pilnas kraujas', 'Eritrocitų masė', 'Plazma'], FLP = ['Ringerio laktatas', 'NaCl 0,9 %', 'Hipertoninis NaCl'];
+  const BLP = ['Šviežias visas kraujas', 'Eritrocitų masė', 'Plazma'], FLP = ['Ringerio laktatas', 'NaCl 0,9 %', 'Hipertoninis NaCl'];
   const VFS = [['rr', 'KD', 'k./min', [8, 12, 16, 20, 24, 30]], ['spo2', 'SpO₂', '%', [88, 90, 92, 94, 96, 98]], ['hr', 'Pulsas', 'k./min', [50, 60, 80, 100, 120, 140, 'nečiuopiamas']],
     ['bp', 'AKS', 'mm Hg', null], ['pain', 'Skausmas', '0–10', null], ['gcs', 'GKS', '3–15', [15, 14, 13, 12, 9, 8, 6, 3]]];
   const BPQ = [[70, 80, 90, 100, 120, 140], [40, 50, 60, 70, 80, 90]];
@@ -1366,7 +1366,7 @@ const MC = (() => {
         // skysčiai ir kraujas
         const w = typeof KR !== 'undefined' ? LS.get(TCFG.pre + 'wbb', null) : null;
         if (w && typeof w === 'object' && (w.t2 || w.don || w.donG) && !s.rows.some(r => r.src === 'kr'))
-          h += `<button class="mqsug" data-sa="kr"><span><b>Šviežias pilnas kraujas</b><small>iš kraujo banko įrašo${w.don || w.donG ? ': donoras ' + esc([w.don, w.donG].filter(Boolean).join(' ')) : ''}${w.t2 ? ' · ' + hm(+w.t2) : ''}</small></span><b>Įrašyti ›</b></button>`;
+          h += `<button class="mqsug" data-sa="kr"><span><b>Šviežias visas kraujas</b><small>iš kraujo banko įrašo${w.don || w.donG ? ': donoras ' + esc([w.don, w.donG].filter(Boolean).join(' ')) : ''}${w.t2 ? ' · ' + hm(+w.t2) : ''}</small></span><b>Įrašyti ›</b></button>`;
         const F = SH.fl, isB = BLP.indexOf(F.name) >= 0, amts = F.man ? ['250 ml', '500 ml', '1000 ml', '1 vnt.'] : !F.name ? [] : isB ? ['1 vnt.', '2 vnt.'] : F.name === 'Hipertoninis NaCl' ? ['250 ml'] : ['250 ml', '500 ml', '1000 ml'];
         h += '<div class="mqlab">Kraujo produktai</div><div class="mqrow">' + BLP.map(p => `<button class="mqc${!F.man && F.name === p ? ' on' : ''}" data-sa="flp" data-v="${esc(p)}" aria-pressed="${!F.man && F.name === p}">${esc(p)}</button>`).join('') + '</div>' +
           '<div class="mqlab">Skysčiai</div><div class="mqrow">' + FLP.map(p => `<button class="mqc${!F.man && F.name === p ? ' on' : ''}" data-sa="flp" data-v="${esc(p)}" aria-pressed="${!F.man && F.name === p}">${esc(p)}</button>`).join('') + '</div>' +
@@ -1568,12 +1568,12 @@ const MC = (() => {
       }
       case 'kr': {
         const w = LS.get(TCFG.pre + 'wbb', null) || {};
-        const note = w.don || w.donG ? 'Šviežias pilnas kraujas – donoras ' + [w.don, w.donG].filter(Boolean).join(' ') : '';
+        const note = w.don || w.donG ? 'Šviežias visas kraujas – donoras ' + [w.don, w.donG].filter(Boolean).join(' ') : '';
         return commit(s => {
-          const x = { g: 'bl', name: 'Šviežias pilnas kraujas', dose: '', route: '', time: w.t2 ? hm(+w.t2) : nowHM(), src: 'kr' };
+          const x = { g: 'bl', name: 'Šviežias visas kraujas', dose: '', route: '', time: w.t2 ? hm(+w.t2) : nowHM(), src: 'kr' };
           const o = s.rows.find(r => r.src === 'kr'); if (o) Object.assign(o, x); else s.rows.push(x);
           if (note && s.txTxt.indexOf(note) < 0) s.txTxt = [s.txTxt.trim(), note].filter(Boolean).join('; ');
-        }, 'Įrašyta: šviežias pilnas kraujas');
+        }, 'Įrašyta: šviežias visas kraujas');
       }
       // sužalojimas
       case 'mkt': SH.t = v; tool = v; return shRender();

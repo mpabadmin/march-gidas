@@ -11,7 +11,7 @@ const E = window.ETC;
 const fig = (src, cap) => `<figure class="fig"><a href="img/tccc/${src}.webp" target="_blank" rel="noopener"><img loading="lazy" src="img/tccc/${src}.webp" alt="${cap}"></a><figcaption>${cap}<small>Iliustracija: Joint Trauma System (Deployed Medicine) · tccc.org.ua</small></figcaption></figure>`;
 const sk = (n, t) => `<a href="#/igudis/${n}">${t || 'Įgūdis #' + n}</a>`;
 
-E.versija = '2026-11-13 v39 (suderinta su ETC gidu: fentanilio dozių žymos – ankstesnės TCCC; 9-Line siuntėjo šaukinio etiketė pagal LK formą)';
+E.versija = '2026-11-28 v40 (terminas „visas kraujas“ vietoj „pilnas kraujas“, kaip ETC ir PCC; paieška randa ir pagal seną žodį)';
 E.programa = 'March gidas';
 // Pranešimų priėmimas – ta pati Google lentelė kaip ETC gido (pranešimai žymimi „March gidas“)
 E.atsiliepimai = { url: 'https://script.google.com/macros/s/AKfycbyUpzDmAClJ40FMltkHi21Ozc4PpItRr3u6yy4rU0DKNGe7JkRBnOr0y42wLwpJcBau/exec' };
@@ -106,7 +106,7 @@ E.sarasai = {
       { t: 'Konversija – kuo anksčiau (siekti < 2 val.), jei: nėra šoko, žaizdą galima stebėti, ne amputacija', k: true, sk: 8, s: ['CLS po 2 val. – tik CMC ar aukštesnio lygio mediko nurodymu', 'Uždėto > 6 val. nenuimkite (tik esant stebėsenai ir laboratorijai)'] },
       { t: 'IV / IO prieiga (šokas ar jo rizika; vaistai, kurių negalima per burną) – 18 G IV, nepavyksta – IO', g: 'CMC', sk: 19 },
       { t: 'TXA 2 g lėtai IV / IO – kuo anksčiau, ne vėliau kaip per 3 val. nuo sužeidimo', g: 'CMC', k: true, sk: 20, r: '#/vaistas/txa', s: ['Tikėtina transfuzija (šokas, didelė amputacija, penetruojanti liemens trauma, stiprus kraujavimas) arba reikšminga galvos smegenų trauma ar sutrikusi sąmonė po sprogimo ar bukos traumos'] },
-      { t: 'Hemoraginis šokas – kraujas, kol: čiuopiamas radialinis pulsas, pagerėjusi sąmonė arba sAKS 100 mm Hg (TCCC 2026)', g: 'CMC', sk: 20, s: ['Šaltai laikytas mažo titro O pilnas kraujas → iš anksto ištirtų donorų šviežias mažo titro O pilnas kraujas → plazma : eritrocitai : trombocitai 1 : 1 : 1 → 1 : 1 → plazma ar eritrocitai', 'Neištirtas šviežias kraujas – tik mediko nurodymu, apmokyto personalo'] },
+      { t: 'Hemoraginis šokas – kraujas, kol: čiuopiamas radialinis pulsas, pagerėjusi sąmonė arba sAKS 100 mm Hg (TCCC 2026)', g: 'CMC', sk: 20, s: ['Šaltai laikytas mažo titro O visas kraujas → iš anksto ištirtų donorų šviežias mažo titro O visas kraujas → plazma : eritrocitai : trombocitai 1 : 1 : 1 → 1 : 1 → plazma ar eritrocitai', 'Neištirtas šviežias kraujas – tik mediko nurodymu, apmokyto personalo'] },
       { t: 'Po pirmo kraujo vieneto – kalcis: 30 ml 10 % kalcio gliukonato (arba 10 ml 10 % kalcio chlorido)', g: 'CMC', sk: 20, r: '#/vaistas/kalcis' },
       { t: 'Nėra šoko – IV skysčių nereikia; sąmoningas ir galintis nuryti gali gerti' },
       { t: 'Gydant šoką – kartu pradėkite hipotermijos prevenciją' },

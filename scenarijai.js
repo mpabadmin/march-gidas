@@ -492,7 +492,7 @@ window.ETC.scenarijai = [
     ]
    },
    {
-    "sit": "(CMC) Perpilamas šaltai laikytas mažo titro O pilnas kraujas; pirmasis vienetas baigtas.",
+    "sit": "(CMC) Perpilamas šaltai laikytas mažo titro O visas kraujas; pirmasis vienetas baigtas.",
     "gp": {
      "Radialinis pulsas": "silpnas"
     },
@@ -1697,7 +1697,7 @@ window.ETC.scenarijai = [
     ]
    },
    {
-    "sit": "(CMC) Sutvarsčius sužeistasis tapo mieguistas, radialinis pulsas – silpnas (šokas). Įvedėte IO, suleidote TXA ir perpylėte vieną šaltai laikyto mažo titro O pilno kraujo vienetą. Dabar radialinis pulsas čiuopiamas, sąmonė pagerėjo.",
+    "sit": "(CMC) Sutvarsčius sužeistasis tapo mieguistas, radialinis pulsas – silpnas (šokas). Įvedėte IO, suleidote TXA ir perpylėte vieną šaltai laikyto mažo titro O viso kraujo vienetą. Dabar radialinis pulsas čiuopiamas, sąmonė pagerėjo.",
     "gp": {
      "AVPU": "A",
      "Radialinis pulsas": "čiuopiamas"
@@ -2450,7 +2450,7 @@ window.ETC.scenarijai = [
   "lygis": "CMC",
   "q": [
    {
-    "sit": "(CMC) Kuopos medicinos punkte – karys po šautinės šlaunies žaizdos, šoke; turniketas veiksmingas, IO veikia, TXA suleista. Turite tik šaltai laikyto mažo titro O Rh teigiamo pilno kraujo, EldonCard dar nepadaryta.",
+    "sit": "(CMC) Kuopos medicinos punkte – karys po šautinės šlaunies žaizdos, šoke; turniketas veiksmingas, IO veikia, TXA suleista. Turite tik šaltai laikyto mažo titro O Rh teigiamo viso kraujo, EldonCard dar nepadaryta.",
     "gp": {
      "AVPU": "V",
      "Radialinis pulsas": "silpnas",
@@ -2471,7 +2471,7 @@ window.ETC.scenarijai = [
       "ok": true
      }
     ],
-    "why": "Pirmenybė – šaltai laikytas mažo titro O pilnas kraujas. Jei Rh neigiamo iš karto nėra, šoke tinka Rh teigiamas; grupės nustatymas perpylimo nevėlina.",
+    "why": "Pirmenybė – šaltai laikytas mažo titro O visas kraujas. Jei Rh neigiamo iš karto nėra, šoke tinka Rh teigiamas; grupės nustatymas perpylimo nevėlina.",
     "ref": [
      "#/igudis/20",
      "#/s/tfc-c"

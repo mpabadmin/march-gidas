@@ -193,7 +193,7 @@ function stem(t) {
   return t;
 }
 const words = s => ' ' + norm(s).replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
-const qToks = q => words(q).trim().split(' ').filter(Boolean).map(stem);
+const qToks = q => words(q).trim().split(' ').filter(Boolean).map(w => /^piln(as|o|a|u|am)$/.test(w) ? 'visas' : w).map(stem); // „pilnas kraujas“ → „visas kraujas“ (terminas pakeistas 2026-11)
 
 function buildIdx() {
   const I = [];
