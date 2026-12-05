@@ -7,7 +7,7 @@ LŠS Vilniaus 1040 medicinos šaulių kuopa · https://march.1040medkuopa.lt
 
 - **Fazės:** CUF (pagalba apšaudymo metu), TFC (taktinė lauko pagalba, MARCH PAWS), TACEVAC (taktinė evakuacijos pagalba). Kiekviena fazė turi kontrolinius sąrašus.
 - **9-Line MEDEVAC prašymas:** karo ir taikos meto versijos, GPS → MGRS, skaitymas per radiją, kopijavimas.
-- **Nukentėjusiojo kortelė (DD1380):** kaip ETC gide – kūno schema su žymėmis (žaizda, kraujavimas, lūžis, nudegimas, amputacija, turniketas su laiku), požymiai, gydymas, MIST perdavimo tekstas ir skaitymo režimas; keli sužeistieji. Popierinės kortelės nuskaitymas (be interneto), perdavimas QR kodu tarp ETC, March ir PCC gidų (vardo, gimimo datos ir teikėjų kode nėra). Seni MIST formos duomenys perkeliami automatiškai (originalas – `mg-mist-v1`).
+- **Nukentėjusiojo kortelė (DD1380):** kaip Role 1 gide – kūno schema su žymėmis (žaizda, kraujavimas, lūžis, nudegimas, amputacija, turniketas su laiku), požymiai, gydymas, MIST perdavimo tekstas ir skaitymo režimas; keli sužeistieji. Popierinės kortelės nuskaitymas (be interneto), perdavimas QR kodu tarp ETC, March ir PCC gidų (vardo, gimimo datos ir teikėjų kode nėra). Seni MIST formos duomenys perkeliami automatiškai (originalas – `mg-mist-v1`).
 - **GKS skaičiuoklė:** Glasgow komos skalė, GKS-P, perkėlimas į dabartinio sužeistojo kortelę.
 - **10s triažas:** NHS Ten Second Triage, skaičiavimas.
 - **SITREP, CONTREP, SALUTE:** pranešimų formos su DTG (DDHHMM, zona, mėnuo, metai).
@@ -16,7 +16,7 @@ LŠS Vilniaus 1040 medicinos šaulių kuopa · https://march.1040medkuopa.lt
 - **Vaistai:** pagal TCCC 2026 gaires. Žyma CMC reiškia, kad vaistą skiria kovos medikas. Vaisto puslapyje – „Lietuvoje: preparatai ir pakuotės“ (VVKT).
 - **Sąsaja:** vienas režimas. Pradžia – piktogramos (fazės CUF / TFC / TACEVAC ir MEDEVAC įrankiai), apačioje – Pradžia, Pacientas, Vaistai, Įgūdžiai, Vertinimas, Treniruotė. Antraštėje – lygis CLS / CMC (CLS lygyje CMC veiksmai paslėpti), naktinis režimas, pranešimas apie klaidą, paieška, nustatymai. Paaiškinimai ir šaltiniai – po ⓘ arba „Paaiškinimas“. Juosta „Tik pagalbinė priemonė“ su TCCC kurso nuoroda.
 - **Nustatymai:** lygis, sužeistųjų duomenų trynimas (ir automatinis), priminimai, iliustracijos be interneto, „Kitos programėlės“ (SIM, ETC, PCC, apps.1040medkuopa.lt).
-- **Pranešimai apie klaidas:** komentaras ir ekrano vaizdas keliauja į tą pačią Google lentelę kaip ETC gido pranešimai (`etc-gidas/tools/atsiliepimai.gs`). Pranešimai žymimi „[March]“.
+- **Pranešimai apie klaidas:** komentaras ir ekrano vaizdas keliauja į tą pačią Google lentelę kaip Role 1 gido (buvusio ETC gido) pranešimai (`etc-gidas/tools/atsiliepimai.gs`). Pranešimai žymimi „[March]“.
 
 ## Šaltiniai (pirmenybės tvarka)
 
